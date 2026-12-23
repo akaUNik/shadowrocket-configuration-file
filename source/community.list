@@ -18,6 +18,7 @@ threads
 tiktok
 tronlink
 whatsapp
+soundcloud
 
 # youtube
 googleapis.com
@@ -65,6 +66,10 @@ patreon.com
 premierleague.com
 spotifycdn.com
 scdn.co
+sponsor.ajay.app
+api.sponsor.ajay.app
+jetphotos.com
+sndcdn.com
 
 # tools
 aol.com
@@ -112,7 +117,6 @@ gameloft.com
 
 # network
 browserleaks.com
-ifconfig.me
 ipinfo.io
 maxmind.com
 speedtest.net

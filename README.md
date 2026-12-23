@@ -4,6 +4,21 @@
 
 Оперативное обсуждения конфигураций и настроек в телеграм-чате [«Про Shadowrocket на русском»](https://t.me/shadowrocket_ru).
 
+## Обновление правил в этом форке
+
+[Скачать sr_ru_full.conf](https://raw.githubusercontent.com/akaUNik/shadowrocket-configuration-file/main/conf/sr_ru_full.conf).
+После перехода со старой версии обновите профиль в Shadowrocket, чтобы загрузить новые адреса RULE-SET.
+Для burdakov.su действует DIRECT, для его поддоменов — PROXY.
+
+[GitHub Actions](https://github.com/akaUNik/shadowrocket-configuration-file/actions/workflows/build-and-publish.yml)
+запускает сборку ежедневно в 03:00 МСК, при push в main и вручную через Run workflow.
+Расписание относится к публикации файлов на GitHub. Загрузка на устройство зависит от Shadowrocket.
+
+- Сборка основана на [upstream](https://github.com/misha-tgshv/shadowrocket-configuration-file/tree/f6cd7f8b891b667a47ffee29d0e7fb9a9d39fc99/tools). Локальный запуск на Ubuntu — `./tools/build.sh`, только списки — `./tools/build-rules.sh`.
+- Профили full, geo и extended редактируются в conf/ вручную. Остальные собираются из source/general-template.conf и tools/conf/.
+- В full используются custom-proxy (PROXY), domains_ipchecker и domains_geo_detect (DIRECT), а также [белые списки](tools/rules/whitelists.py) подсетей и доменов (DIRECT). Исключения задаются в [custom-proxy.sh](tools/rules/custom-proxy.sh) и [domains_ipchecker.sh](tools/rules/domains_ipchecker.sh).
+- Списки community и domain_ips собираются из файлов в source/. Правки в автоматически созданных файлах будут перезаписаны.
+
 ## Генератор конфигов
 Настройте под себя [конфиг](http://rocket-conf.ru?ref=github) и скачайте его на устройство. 
 
@@ -11,19 +26,19 @@
 
 | Конфиг             | Краткое описание                                                                                             |
 |--------------------|-------------------------------------------------------------------------------------------------------------|
-| [sr_ru_basic.conf](https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/refs/heads/main/conf/sr_ru_basic.conf)  | Базовый конфиг: весь трафик идет напрямую через оператора, кроме доменов из списка, для которых используется прокси. Включает списки сообщества «Про Shadowrocket на русском» и порты голосового трафика.        |
-| [sr_ru_geo.conf](https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/refs/heads/main/conf/sr_ru_geo.conf)  | Все в прокси кроме доменов ru/рф, они мимо туннеля. Лучший вариант для звонков Telegram, Whatsapp и Facetime. Подключите дополительно ГЕО базы, ссылки на них есть в 94 строке. Обратите внимание, что может увеличиться время загрузки из Апстора и возможны другими минусы, которые автор пока не обнаружил.|
-| [sr_ru_whitelist.conf](https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/refs/heads/main/conf/sr_ru_whitelist.conf)  | БС через провайдера, а остальное в прокси|
+| [sr_ru_basic.conf](https://raw.githubusercontent.com/akaUNik/shadowrocket-configuration-file/refs/heads/main/conf/sr_ru_basic.conf)  | Базовый конфиг: весь трафик идет напрямую через оператора, кроме доменов из списка, для которых используется прокси. Включает списки сообщества «Про Shadowrocket на русском» и порты голосового трафика.        |
+| [sr_ru_geo.conf](https://raw.githubusercontent.com/akaUNik/shadowrocket-configuration-file/refs/heads/main/conf/sr_ru_geo.conf)  | Все в прокси кроме доменов ru/рф, они мимо туннеля. Лучший вариант для звонков Telegram, Whatsapp и Facetime. Подключите дополительно ГЕО базы, ссылки на них есть в 94 строке. Обратите внимание, что может увеличиться время загрузки из Апстора и возможны другими минусы, которые автор пока не обнаружил.|
+| [sr_ru_whitelist.conf](https://raw.githubusercontent.com/akaUNik/shadowrocket-configuration-file/refs/heads/main/conf/sr_ru_whitelist.conf)  | БС через провайдера, а остальное в прокси|
 
 ## Особенности
 - Для популярных доменов (например, Instagram, YouTube) применяется дополнительное подправило `DOMAIN-KEYWORD`;
 - Используются подправила `DOMAIN-SUFFIX` для корректной работы с поддоменами и расширяющие возможности, если появился новый поддомен;
-- Подключите конфиг [sr_ru_extended.conf](https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/refs/heads/main/conf/sr_ru_extended.conf) и добавьте свои правила, если чего-то нет в списках выше. Удобно, что ничего не слетает после обновления;
-- [sr_nonru_basic.conf](https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/refs/heads/main/conf/sr_nonru_basic.conf). Конфиг для тех, кто зарубежом, проксирующий все российские домены и домены на кириллице.
+- Подключите конфиг [sr_ru_extended.conf](https://raw.githubusercontent.com/akaUNik/shadowrocket-configuration-file/refs/heads/main/conf/sr_ru_extended.conf) и добавьте свои правила, если чего-то нет в списках выше. Удобно, что ничего не слетает после обновления;
+- [sr_nonru_basic.conf](https://raw.githubusercontent.com/akaUNik/shadowrocket-configuration-file/refs/heads/main/conf/sr_nonru_basic.conf). Конфиг для тех, кто зарубежом, проксирующий все российские домены и домены на кириллице.
 
 ## Модули
-- Для YouTube доступен модуль [YT-Premium-V1-RU.module](https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/refs/heads/release/modules/YT-Premium-V1-RU.module) с отключенными китайскими субтитрами и необходимыми правилами. Требует выпуск HTTPS-сертификата на устройства. Хорошо работает на iOS, плохо на macOS и не работает на Apple TV.
-- Для расшифровки сертификатов используйте модуль [Сertificate](https://github.com/misha-tgshv/shadowrocket-configuration-file/blob/main/modules/Certificate.module). Не придется каждый раз выпускать сертификаты после обновления iOS. Просто создайте один раз сертификат и закиньте в него свои ca-passphrase и ca-p12.
+- Для YouTube доступен модуль [YT-Premium-V1-RU.module](https://raw.githubusercontent.com/akaUNik/shadowrocket-configuration-file/refs/heads/release/modules/YT-Premium-V1-RU.module) с отключенными китайскими субтитрами и необходимыми правилами. Требует выпуск HTTPS-сертификата на устройства. Хорошо работает на iOS, плохо на macOS и не работает на Apple TV.
+- Для расшифровки сертификатов используйте модуль [Сertificate](https://github.com/akaUNik/shadowrocket-configuration-file/blob/main/modules/Certificate.module). Не придется каждый раз выпускать сертификаты после обновления iOS. Просто создайте один раз сертификат и закиньте в него свои ca-passphrase и ca-p12.
 
 ## Актуальные списки
 - `domains_community.list` — домены сообщества «Про Shadowrocket на русском», включающие универсальные правила для популярных доменов;
