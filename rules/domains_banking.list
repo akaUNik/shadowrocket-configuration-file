@@ -1,11 +1,12 @@
 # NAME: domains_banking.list
 # AUTHOR: misha-tgshv
-# REPO: https://github.com/misha-tgshv/shadowrocket-configuration-file
-# UPDATED: 2026-05-19 05:01:41 MSK
+# REPO: https://github.com/akaUNik/shadowrocket-configuration-file
+# UPDATED: 2026-12-23 15:37:54 MSK
 # SOURCE: https://www.cbr.ru/banking_sector/credit/cowebsites/
-# TOTAL: 1025
+# TOTAL: 1033
 DOMAIN-SUFFIX,1.psbank.ru
 DOMAIN-SUFFIX,13.alfabank.ru
+DOMAIN-SUFFIX,13.alfabank.tv
 DOMAIN-SUFFIX,131.ru
 DOMAIN-SUFFIX,1c.raif.ru
 DOMAIN-SUFFIX,1cb.ru
@@ -29,6 +30,7 @@ DOMAIN-SUFFIX,acquiring.pervbank.ru
 DOMAIN-SUFFIX,acquiring.vtb.ru
 DOMAIN-SUFFIX,acs.pervbank.ru
 DOMAIN-SUFFIX,action.norvikbank.ru
+DOMAIN-SUFFIX,agent.chelind.ru
 DOMAIN-SUFFIX,agroros.ru
 DOMAIN-SUFFIX,ai-bank.ru
 DOMAIN-SUFFIX,aic.ru
@@ -46,11 +48,14 @@ DOMAIN-SUFFIX,alfa-bank.com
 DOMAIN-SUFFIX,alfa-bank.ru
 DOMAIN-SUFFIX,alfabank.com
 DOMAIN-SUFFIX,alfabank.ru
+DOMAIN-SUFFIX,alfabank.sale
 DOMAIN-SUFFIX,alfafinance.ru
 DOMAIN-SUFFIX,alfafuture.com
 DOMAIN-SUFFIX,alfafuture.ru
+DOMAIN-SUFFIX,alfaglobal.alfabank.ru
 DOMAIN-SUFFIX,alfaleasing.ru
 DOMAIN-SUFFIX,alfapartners.alfabank.ru
+DOMAIN-SUFFIX,alnairao.ru
 DOMAIN-SUFFIX,altbank.com
 DOMAIN-SUFFIX,altynbank.com
 DOMAIN-SUFFIX,amanatpay.ru
@@ -88,6 +93,7 @@ DOMAIN-SUFFIX,aura.planeta-mall.ru
 DOMAIN-SUFFIX,ausn.absolutbank.ru
 DOMAIN-SUFFIX,ausn.gazprombank.ru
 DOMAIN-SUFFIX,auth.lk.vtb.ru
+DOMAIN-SUFFIX,auto.chelind.ru
 DOMAIN-SUFFIX,auto.vtb.ru
 DOMAIN-SUFFIX,autobahn.db.com
 DOMAIN-SUFFIX,autofinancebank.ru
@@ -111,7 +117,6 @@ DOMAIN-SUFFIX,bank-mscb.ru
 DOMAIN-SUFFIX,bank-peresvet.ru
 DOMAIN-SUFFIX,bank-rc.ru
 DOMAIN-SUFFIX,bank-rk.ru
-DOMAIN-SUFFIX,bank-zone.ru
 DOMAIN-SUFFIX,bank.procombank.com
 DOMAIN-SUFFIX,bank45.ru
 DOMAIN-SUFFIX,banka-ui.dev
@@ -141,6 +146,7 @@ DOMAIN-SUFFIX,bantikov.ru
 DOMAIN-SUFFIX,bbr.ru
 DOMAIN-SUFFIX,bcosm.ru
 DOMAIN-SUFFIX,bcs-bank.ru
+DOMAIN-SUFFIX,beautifulcompliment-my.gift-cards.ru
 DOMAIN-SUFFIX,beauty-my.gift-cards.ru
 DOMAIN-SUFFIX,benefit.gift-cards.ru
 DOMAIN-SUFFIX,bereit.ru
@@ -171,6 +177,7 @@ DOMAIN-SUFFIX,business.energotransbank.com
 DOMAIN-SUFFIX,business.faktura.ru
 DOMAIN-SUFFIX,business.rsb.ru
 DOMAIN-SUFFIX,business.united.ru
+DOMAIN-SUFFIX,bystrobank.ru
 DOMAIN-SUFFIX,ca-cib.ru
 DOMAIN-SUFFIX,capital-bank.ru
 DOMAIN-SUFFIX,capitalbank.ru
@@ -188,7 +195,6 @@ DOMAIN-SUFFIX,centrinvest.ru
 DOMAIN-SUFFIX,cfo-front.alfabank.ru
 DOMAIN-SUFFIX,chat.gbo.gazprombank.ru
 DOMAIN-SUFFIX,chat.online.gpb.ru
-DOMAIN-SUFFIX,che.maxi-shopping.ru
 DOMAIN-SUFFIX,chelind.ru
 DOMAIN-SUFFIX,chelindbank.ru
 DOMAIN-SUFFIX,chelindclub.ru
@@ -209,16 +215,15 @@ DOMAIN-SUFFIX,coins.tsbnk.ru
 DOMAIN-SUFFIX,columbus.gift-cards.ru
 DOMAIN-SUFFIX,comfortcredit.ru
 DOMAIN-SUFFIX,commerzbank.ru
+DOMAIN-SUFFIX,compasrnko.ru
 DOMAIN-SUFFIX,corona-perevod.com
 DOMAIN-SUFFIX,coronaperevod.com
-DOMAIN-SUFFIX,corp-lkk.norvikbank.ru
 DOMAIN-SUFFIX,corpcard.alfabank.ru
 DOMAIN-SUFFIX,cosmos-bank.ru
 DOMAIN-SUFFIX,cr20.ccb2.ru
 DOMAIN-SUFFIX,cred.metib.ru
 DOMAIN-SUFFIX,credit-fl-lkk.agroros.ru
 DOMAIN-SUFFIX,credit-lkk.agroros.ru
-DOMAIN-SUFFIX,credit-zenit.ru
 DOMAIN-SUFFIX,credit.chelind.ru
 DOMAIN-SUFFIX,credit.sovcombank.ru
 DOMAIN-SUFFIX,creditbusiness.chelind.ru
@@ -261,7 +266,6 @@ DOMAIN-SUFFIX,doncombank.ru
 DOMAIN-SUFFIX,donkombank.ru
 DOMAIN-SUFFIX,donteksbank.ru
 DOMAIN-SUFFIX,dp.sngb.ru
-DOMAIN-SUFFIX,dsrnko.ru
 DOMAIN-SUFFIX,dtb1.ru
 DOMAIN-SUFFIX,dvbank.ru
 DOMAIN-SUFFIX,earco.ru
@@ -276,30 +280,31 @@ DOMAIN-SUFFIX,efis-nco.ru
 DOMAIN-SUFFIX,el-plat.ru
 DOMAIN-SUFFIX,elecsnet.ru
 DOMAIN-SUFFIX,eleksir.finance
+DOMAIN-SUFFIX,elementbank.ru
 DOMAIN-SUFFIX,emitent.pervbank.ru
 DOMAIN-SUFFIX,en.nrb.ru
 DOMAIN-SUFFIX,energobank.ru
 DOMAIN-SUFFIX,energotransbank.com
 DOMAIN-SUFFIX,enter.unicredit.ru
 DOMAIN-SUFFIX,envelope.lockobank.ru
+DOMAIN-SUFFIX,equb.finance
 DOMAIN-SUFFIX,er-fin.com
-DOMAIN-SUFFIX,ermakbank.ru
 DOMAIN-SUFFIX,etbank.ru
 DOMAIN-SUFFIX,euroalliance.ru
 DOMAIN-SUFFIX,events.online.gpb.ru
 DOMAIN-SUFFIX,everyx.ru
-DOMAIN-SUFFIX,evrofinance.ru
 DOMAIN-SUFFIX,exibank.ru
 DOMAIN-SUFFIX,eximbank.ru
 DOMAIN-SUFFIX,expobank.ru
 DOMAIN-SUFFIX,factoring.alfabank.ru
 DOMAIN-SUFFIX,festival.gift-cards.ru
-DOMAIN-SUFFIX,fifa.alfabank.ru
 DOMAIN-SUFFIX,file.rshb.ru
 DOMAIN-SUFFIX,filebox-test.alfabank.ru
+DOMAIN-SUFFIX,fin-state.ru
 DOMAIN-SUFFIX,finambank.ru
 DOMAIN-SUFFIX,finance.ozon.ru
 DOMAIN-SUFFIX,finbank.ru
+DOMAIN-SUFFIX,finpilot.su
 DOMAIN-SUFFIX,finsb.ru
 DOMAIN-SUFFIX,finstarbank.ru
 DOMAIN-SUFFIX,fintender.ru
@@ -319,10 +324,9 @@ DOMAIN-SUFFIX,gebank.ru
 DOMAIN-SUFFIX,genbank.ru
 DOMAIN-SUFFIX,gethalva.ru
 DOMAIN-SUFFIX,gift-cards.ru
-DOMAIN-SUFFIX,go.unicredit.ru
+DOMAIN-SUFFIX,giftpass.gift-cards.ru
 DOMAIN-SUFFIX,gorbank.spb.ru
 DOMAIN-SUFFIX,gorodpay.ru
-DOMAIN-SUFFIX,gp.zenit.ru
 DOMAIN-SUFFIX,gpb.ru
 DOMAIN-SUFFIX,granat.az
 DOMAIN-SUFFIX,granatpay.ru
@@ -357,6 +361,7 @@ DOMAIN-SUFFIX,id-test.alfabank.ru
 DOMAIN-SUFFIX,idea.sovcombank.ru
 DOMAIN-SUFFIX,ilove-car.vtb.ru
 DOMAIN-SUFFIX,ilovecar.vtb.ru
+DOMAIN-SUFFIX,imall.gift-cards.ru
 DOMAIN-SUFFIX,import-export.energotransbank.com
 DOMAIN-SUFFIX,in-bank.ru
 DOMAIN-SUFFIX,infinite.kk.bank
@@ -376,6 +381,7 @@ DOMAIN-SUFFIX,invest.rshb.ru
 DOMAIN-SUFFIX,investday.vtb.ru
 DOMAIN-SUFFIX,investments.alfabank.ru
 DOMAIN-SUFFIX,ipb.ru
+DOMAIN-SUFFIX,ipoteka-biz.chelind.ru
 DOMAIN-SUFFIX,ipoteka-online.vtb.ru
 DOMAIN-SUFFIX,ipoteka.chelind.ru
 DOMAIN-SUFFIX,ipoteka.raiffeisen.ru
@@ -390,8 +396,8 @@ DOMAIN-SUFFIX,jncd.gift-cards.ru
 DOMAIN-SUFFIX,job.alfabank.ru
 DOMAIN-SUFFIX,job.cifra-bank.ru
 DOMAIN-SUFFIX,job.delo.ru
+DOMAIN-SUFFIX,journal.sovcombank.ru
 DOMAIN-SUFFIX,journal.uralsib.ru
-DOMAIN-SUFFIX,jpmorgan.ru
 DOMAIN-SUFFIX,k-accounts.gazprombank.ru
 DOMAIN-SUFFIX,kaleidoscope-center.gift-cards.ru
 DOMAIN-SUFFIX,kalinamall.gift-cards.ru
@@ -419,13 +425,9 @@ DOMAIN-SUFFIX,klookva.ru
 DOMAIN-SUFFIX,km.gift-cards.ru
 DOMAIN-SUFFIX,kmb.ru
 DOMAIN-SUFFIX,kollag.gift-cards.ru
-DOMAIN-SUFFIX,kontur.ru
-DOMAIN-SUFFIX,korona-perevod.com
+DOMAIN-SUFFIX,konturbank.ru
 DOMAIN-SUFFIX,korona.com
 DOMAIN-SUFFIX,koronapay.com
-DOMAIN-SUFFIX,koronapay.ru
-DOMAIN-SUFFIX,koronaperevod.com
-DOMAIN-SUFFIX,koronaperevod.ru
 DOMAIN-SUFFIX,koshelev-bank.ru
 DOMAIN-SUFFIX,kosmos.gift-cards.ru
 DOMAIN-SUFFIX,kpk-korona.ru
@@ -476,7 +478,6 @@ DOMAIN-SUFFIX,lk.digital.uralsib.ru
 DOMAIN-SUFFIX,lk.mkb.ru
 DOMAIN-SUFFIX,lk.nskbl.ru
 DOMAIN-SUFFIX,lk.olabank.ru
-DOMAIN-SUFFIX,lk.open-broker.ru
 DOMAIN-SUFFIX,lk.pervbank.ru
 DOMAIN-SUFFIX,lk.slaviabank.ru
 DOMAIN-SUFFIX,lk.ubrr.ru
@@ -514,6 +515,7 @@ DOMAIN-SUFFIX,mcbank.ru
 DOMAIN-SUFFIX,mcbankrus.ru
 DOMAIN-SUFFIX,mcplat.ru
 DOMAIN-SUFFIX,meal.gift-cards.ru
+DOMAIN-SUFFIX,media.halvacard.ru
 DOMAIN-SUFFIX,mega-adygeya-my.gift-cards.ru
 DOMAIN-SUFFIX,mega-belaya-dacha-my.gift-cards.ru
 DOMAIN-SUFFIX,mega-kazan-my.gift-cards.ru
@@ -536,7 +538,6 @@ DOMAIN-SUFFIX,metro.gift-cards.ru
 DOMAIN-SUFFIX,metropolis.gift-cards.ru
 DOMAIN-SUFFIX,mfk-bank.ru
 DOMAIN-SUFFIX,mfk-suncity.gift-cards.ru
-DOMAIN-SUFFIX,mia.ru
 DOMAIN-SUFFIX,million.vtb.ru
 DOMAIN-SUFFIX,mir.chelind.ru
 DOMAIN-SUFFIX,mizuhogroup.com
@@ -550,6 +551,7 @@ DOMAIN-SUFFIX,moretech.vtb.ru
 DOMAIN-SUFFIX,mortgage.vtb.ru
 DOMAIN-SUFFIX,moscombank.ru
 DOMAIN-SUFFIX,moskb.ru
+DOMAIN-SUFFIX,mosnarbank.ru
 DOMAIN-SUFFIX,mosoblbank.ru
 DOMAIN-SUFFIX,mp-bank.ru
 DOMAIN-SUFFIX,mp.akbars.ru
@@ -564,7 +566,6 @@ DOMAIN-SUFFIX,my.energotransbank.com
 DOMAIN-SUFFIX,my.gift-cards.ru
 DOMAIN-SUFFIX,my.snbank.ru
 DOMAIN-SUFFIX,my.vtb.ru
-DOMAIN-SUFFIX,mygift.gift-cards.ru
 DOMAIN-SUFFIX,mygift.ru
 DOMAIN-SUFFIX,mygiftcard.ru
 DOMAIN-SUFFIX,mygiftcardal.gift-cards.ru
@@ -586,7 +587,6 @@ DOMAIN-SUFFIX,nico-bank.ru
 DOMAIN-SUFFIX,nipbank.ru
 DOMAIN-SUFFIX,nkbank.ru
 DOMAIN-SUFFIX,nko-rr.ru
-DOMAIN-SUFFIX,nkoistina.ru
 DOMAIN-SUFFIX,nkomobi.ru
 DOMAIN-SUFFIX,nkz-my.gift-cards.ru
 DOMAIN-SUFFIX,nkz.planeta-mall.ru
@@ -617,8 +617,8 @@ DOMAIN-SUFFIX,old.derzhava.ru
 DOMAIN-SUFFIX,old.gazprombank.ru
 DOMAIN-SUFFIX,old.nsd.ru
 DOMAIN-SUFFIX,olmapay.ru
+DOMAIN-SUFFIX,omnitransfer.ru
 DOMAIN-SUFFIX,oms.rsb.ru
-DOMAIN-SUFFIX,onetwoauto.ru
 DOMAIN-SUFFIX,online.absolutbank.ru
 DOMAIN-SUFFIX,online.akibank.ru
 DOMAIN-SUFFIX,online.bankstavr.ru
@@ -629,9 +629,8 @@ DOMAIN-SUFFIX,online.pikhtabank.ru
 DOMAIN-SUFFIX,online.pscb.ru
 DOMAIN-SUFFIX,online.sovcombank.ru
 DOMAIN-SUFFIX,onlinecredit.ru
-DOMAIN-SUFFIX,open-broker.ru
 DOMAIN-SUFFIX,open.capitalkredit.ru
-DOMAIN-SUFFIX,open.kontur.ru
+DOMAIN-SUFFIX,open.konturbank.ru
 DOMAIN-SUFFIX,open.ru
 DOMAIN-SUFFIX,openapi.raif.ru
 DOMAIN-SUFFIX,opros.sberbank.ru
@@ -647,25 +646,18 @@ DOMAIN-SUFFIX,partner.rusagrobank.com
 DOMAIN-SUFFIX,partner.sinara.ru
 DOMAIN-SUFFIX,partners-c2b.uralsib.ru
 DOMAIN-SUFFIX,partners.united.ru
-DOMAIN-SUFFIX,partnership-new.alfabank.ru
 DOMAIN-SUFFIX,partnership.alfabank.ru
 DOMAIN-SUFFIX,pay.raif.ru
 DOMAIN-SUFFIX,payanyway.ru
 DOMAIN-SUFFIX,paycenter.ru
+DOMAIN-SUFFIX,payinrussia.com
 DOMAIN-SUFFIX,paymentcenter.ru
 DOMAIN-SUFFIX,paymentkit.ru
 DOMAIN-SUFFIX,payments.raiffeisen.ru
+DOMAIN-SUFFIX,paymenttechno.ru
 DOMAIN-SUFFIX,pb.vtb.ru
 DOMAIN-SUFFIX,pearl.gift-cards.ru
 DOMAIN-SUFFIX,people.sovcombank.ru
-DOMAIN-SUFFIX,perevod-korona.biz
-DOMAIN-SUFFIX,perevod-korona.info
-DOMAIN-SUFFIX,perevod-korona.org
-DOMAIN-SUFFIX,perevod-korona.pro
-DOMAIN-SUFFIX,perevod-korona.ru
-DOMAIN-SUFFIX,perevod-korona.su
-DOMAIN-SUFFIX,perevodkorona.com
-DOMAIN-SUFFIX,perevodkorona.ru
 DOMAIN-SUFFIX,perm-planeta-my.gift-cards.ru
 DOMAIN-SUFFIX,perm.planeta-mall.ru
 DOMAIN-SUFFIX,pervbank.ru
@@ -673,6 +665,8 @@ DOMAIN-SUFFIX,pharma.gift-cards.ru
 DOMAIN-SUFFIX,pikhtabank.ru
 DOMAIN-SUFFIX,pin.rsb.ru
 DOMAIN-SUFFIX,planeta.gift-cards.ru
+DOMAIN-SUFFIX,platapay.ru
+DOMAIN-SUFFIX,platiforma.ru
 DOMAIN-SUFFIX,poidem.ru
 DOMAIN-SUFFIX,pokazhem.delo.ru
 DOMAIN-SUFFIX,pokupay.ru
@@ -681,6 +675,7 @@ DOMAIN-SUFFIX,portal-da.ru
 DOMAIN-SUFFIX,portal.bank-hlynov.ru
 DOMAIN-SUFFIX,pos.rsb.ru
 DOMAIN-SUFFIX,postcard.alfabank.ru
+DOMAIN-SUFFIX,pr-pay.ru
 DOMAIN-SUFFIX,primbank.ru
 DOMAIN-SUFFIX,priobye.ru
 DOMAIN-SUFFIX,priovtb.com
@@ -697,12 +692,14 @@ DOMAIN-SUFFIX,profilbank.ru
 DOMAIN-SUFFIX,profit.akbars.ru
 DOMAIN-SUFFIX,promo.crediteurope.ru
 DOMAIN-SUFFIX,promo.kk.bank
+DOMAIN-SUFFIX,promo.konturbank.ru
 DOMAIN-SUFFIX,promo.norvikbank.ru
 DOMAIN-SUFFIX,promo.sber.ru
 DOMAIN-SUFFIX,promo.slbank.ru
 DOMAIN-SUFFIX,promo.united.ru
 DOMAIN-SUFFIX,prostobank.online
 DOMAIN-SUFFIX,prostodar-my.gift-cards.ru
+DOMAIN-SUFFIX,prostodar.ru
 DOMAIN-SUFFIX,prvbank.ru
 DOMAIN-SUFFIX,psbank.ru
 DOMAIN-SUFFIX,psblog.ru
@@ -712,7 +709,6 @@ DOMAIN-SUFFIX,pskb.com
 DOMAIN-SUFFIX,ptkb.ru
 DOMAIN-SUFFIX,pushkinopark.gift-cards.ru
 DOMAIN-SUFFIX,pvubank.com
-DOMAIN-SUFFIX,qandyapp.ru
 DOMAIN-SUFFIX,queue.snbank.ru
 DOMAIN-SUFFIX,rabota.alfabank.ru
 DOMAIN-SUFFIX,rabota.vtb.ru
@@ -730,6 +726,7 @@ DOMAIN-SUFFIX,realty.pervbank.ru
 DOMAIN-SUFFIX,refinans.chelind.ru
 DOMAIN-SUFFIX,reg.lockobank.ru
 DOMAIN-SUFFIX,reg.ubrr.ru
+DOMAIN-SUFFIX,rencapbank.com
 DOMAIN-SUFFIX,rencapbank.ru
 DOMAIN-SUFFIX,rencredit.ru
 DOMAIN-SUFFIX,repository.nsd.ru
@@ -737,6 +734,7 @@ DOMAIN-SUFFIX,res.pervbank.ru
 DOMAIN-SUFFIX,research.alfabank.ru
 DOMAIN-SUFFIX,research.gazprombank.ru
 DOMAIN-SUFFIX,resocreditbank.ru
+DOMAIN-SUFFIX,resortbank.ru
 DOMAIN-SUFFIX,retail.etf-int.ru
 DOMAIN-SUFFIX,retail.rshb.ru
 DOMAIN-SUFFIX,review.kamkombank.ru
@@ -753,10 +751,12 @@ DOMAIN-SUFFIX,rko.norvik.ru
 DOMAIN-SUFFIX,rncofl.ru
 DOMAIN-SUFFIX,rncoluminis.ru
 DOMAIN-SUFFIX,rnko.ru
+DOMAIN-SUFFIX,rnko.vkpay.ru
 DOMAIN-SUFFIX,rosbank-auto.ru
 DOMAIN-SUFFIX,rosbank.ru
 DOMAIN-SUFFIX,roscap.com
 DOMAIN-SUFFIX,roscap.ru
+DOMAIN-SUFFIX,rosdorbank.ru
 DOMAIN-SUFFIX,rosevrobank.ru
 DOMAIN-SUFFIX,rostfinance.ru
 DOMAIN-SUFFIX,round.ru
@@ -771,9 +771,11 @@ DOMAIN-SUFFIX,rshbdigital.ru
 DOMAIN-SUFFIX,rsl.vtb.ru
 DOMAIN-SUFFIX,ru.abchina.com
 DOMAIN-SUFFIX,ru.ccb.com
+DOMAIN-SUFFIX,ru.pinterest.com
 DOMAIN-SUFFIX,rusbsbank.ru
 DOMAIN-SUFFIX,rusfincorp.ru
 DOMAIN-SUFFIX,rusnarbank.ru
+DOMAIN-SUFFIX,russia.jpmorgan.com
 DOMAIN-SUFFIX,russitabank.ru
 DOMAIN-SUFFIX,rzb.ru
 DOMAIN-SUFFIX,s.gazprombank.ru
@@ -790,6 +792,7 @@ DOMAIN-SUFFIX,sberclickstream.ru
 DOMAIN-SUFFIX,sberindex.ru
 DOMAIN-SUFFIX,sberminor.ru
 DOMAIN-SUFFIX,sberprime.sber.ru
+DOMAIN-SUFFIX,sbersova.ru
 DOMAIN-SUFFIX,sbertv.ru
 DOMAIN-SUFFIX,sbionline.ru
 DOMAIN-SUFFIX,sbnk.ru
@@ -867,7 +870,7 @@ DOMAIN-SUFFIX,svoy.alfabank.ru
 DOMAIN-SUFFIX,t-mall.gift-cards.ru
 DOMAIN-SUFFIX,t-win.vtb.ru
 DOMAIN-SUFFIX,tagbank.ru
-DOMAIN-SUFFIX,taidon.ru
+DOMAIN-SUFFIX,tangrm.ru
 DOMAIN-SUFFIX,tatsotsbank.ru
 DOMAIN-SUFFIX,tbank.ru
 DOMAIN-SUFFIX,teatr.vtb.ru
@@ -894,7 +897,6 @@ DOMAIN-SUFFIX,trkplazma.gift-cards.ru
 DOMAIN-SUFFIX,trust.ru
 DOMAIN-SUFFIX,tsbnk.ru
 DOMAIN-SUFFIX,tsumkirov.gift-cards.ru
-DOMAIN-SUFFIX,tula.maxi-shopping.ru
 DOMAIN-SUFFIX,tvoe.delo.ru
 DOMAIN-SUFFIX,ubi.ccb.ru
 DOMAIN-SUFFIX,ubi.icbcmoscow.ru
@@ -955,20 +957,25 @@ DOMAIN-SUFFIX,vtb.promo
 DOMAIN-SUFFIX,vtb.ru
 DOMAIN-SUFFIX,vtb24.ru
 DOMAIN-SUFFIX,vtbfamily.ru
+DOMAIN-SUFFIX,vtbklassika.ru
 DOMAIN-SUFFIX,vtbrussia.ru
 DOMAIN-SUFFIX,vtbstrana.ru
 DOMAIN-SUFFIX,waybank.ru
 DOMAIN-SUFFIX,wb-bank.ru
-DOMAIN-SUFFIX,webmobile.sovcombank.ru
+DOMAIN-SUFFIX,wbpay.ru
+DOMAIN-SUFFIX,wealth-care.ru
 DOMAIN-SUFFIX,welcome.rdb.ru
 DOMAIN-SUFFIX,westernunion.ru
+DOMAIN-SUFFIX,wiki-nvbo.mkb.ru
 DOMAIN-SUFFIX,wm.sovcombank.ru
 DOMAIN-SUFFIX,woori.ru
 DOMAIN-SUFFIX,wumte.ru
 DOMAIN-SUFFIX,xn-----6kcbbbkyqlacrwuz0azpe1g.xn--p1ai # БАНК-РАЗВИТИЕ-СТОЛИЦА.РФ
+DOMAIN-SUFFIX,xn----7sbavzc3bfy3fgy.xn--p1ai # альфа-секьюр.рф
 DOMAIN-SUFFIX,xn----7sbbgpkiac3a6aquke1e.xn--p1ai # РАЗВИТИЕ-СТОЛИЦА.РФ
 DOMAIN-SUFFIX,xn----7sbc1bbpx.xn--p1ai # банк-рк.рф
 DOMAIN-SUFFIX,xn----7sbcc7bbnf3b.xn--p1ai # банк-мскб.рф
+DOMAIN-SUFFIX,xn----7sbcg2bhldj1e7c.xn--p1ai # банк-хлынов.рф
 DOMAIN-SUFFIX,xn----7sbcoetidz6azac4j.com # кубань-кредит.com
 DOMAIN-SUFFIX,xn----7sbcoetidz6azac4j.net # кубань-кредит.net
 DOMAIN-SUFFIX,xn----7sbcoetidz6azac4j.su # кубань-кредит.su
@@ -987,6 +994,7 @@ DOMAIN-SUFFIX,xn--80ab0acbpdb.xn--p1ai # локобанк.рф
 DOMAIN-SUFFIX,xn--80ab0acoo.xn--p1ai # ркбанк.рф
 DOMAIN-SUFFIX,xn--80ab2aant.xn--p1ai # банкрк.рф
 DOMAIN-SUFFIX,xn--80abclbyjxftaheo.xn--p1ai # северстройбанк.рф
+DOMAIN-SUFFIX,xn--80abcykcpfdu.xn--p1ai # норвикбанк.рф
 DOMAIN-SUFFIX,xn--80abidppcrd6g.xn--p1ai # челиндбанк.рф
 DOMAIN-SUFFIX,xn--80abkdocegchudk7aiqk6fud.xn--p1ai # банкстоличныйкредит.рф
 DOMAIN-SUFFIX,xn--80abkdqhcx2axc.xn--p1ai # кубанкредит.рф
@@ -1001,6 +1009,7 @@ DOMAIN-SUFFIX,xn--80atbkdbppdcuz.xn--p1ai # хочуконтракт.рф
 DOMAIN-SUFFIX,xn--90a4aaz.xn--p1ai # чбрр.рф
 DOMAIN-SUFFIX,xn--90ab2c.xn--p1ai # втб.рф
 DOMAIN-SUFFIX,xn--90agclcdedgvi3agok6e7c.xn--p1ai # кбстоличныйкредит.рф
+DOMAIN-SUFFIX,xn--90arf.xn--p1ai # мкб.рф
 DOMAIN-SUFFIX,xn--b1acdqftdebb.xn--80abcykcpfdu.xn--p1ai # новогодний.норвикбанк.рф
 DOMAIN-SUFFIX,xn--b1afbkon4ai1b.xn--p1ai # челинвест.рф
 DOMAIN-SUFFIX,xn--bpay-43d.akbars.ru # аbpay.akbars.ru
@@ -1009,6 +1018,7 @@ DOMAIN-SUFFIX,xn--d1arj.xn--p1ai # нрд.рф
 DOMAIN-SUFFIX,yabank.yandex.ru
 DOMAIN-SUFFIX,yarinterbank.ru
 DOMAIN-SUFFIX,yarmarka.gift-cards.ru
+DOMAIN-SUFFIX,yinhang.co
 DOMAIN-SUFFIX,yoobusiness.ru
 DOMAIN-SUFFIX,yookassa.ru
 DOMAIN-SUFFIX,yoomoney.ru
@@ -1017,15 +1027,13 @@ DOMAIN-SUFFIX,young.vtb.ru
 DOMAIN-SUFFIX,ypmn.ru
 DOMAIN-SUFFIX,zalog.baltinvestbank.com
 DOMAIN-SUFFIX,zalog.sovcombank.ru
-DOMAIN-SUFFIX,zemcombank.ru
+DOMAIN-SUFFIX,zarplata.chelind.ru
 DOMAIN-SUFFIX,zemsky.ru
-DOMAIN-SUFFIX,zenit-card.ru
-DOMAIN-SUFFIX,zenit-clubchampion.ru
-DOMAIN-SUFFIX,zenit-partners.ru
 DOMAIN-SUFFIX,zenit.ru
 DOMAIN-SUFFIX,zenitcard.ru
+DOMAIN-SUFFIX,zenitresearch.ru
+DOMAIN-SUFFIX,zenlt.ru
 DOMAIN-SUFFIX,zero.cmrbank.ru
 DOMAIN-SUFFIX,zeroclient.cmrbank.ru
 DOMAIN-SUFFIX,zhivagobank.ru
 DOMAIN-SUFFIX,ziraatbank.ru
-DOMAIN-SUFFIX,zolotayakorona.ru

@@ -1,7 +1,8 @@
-# Количество доменов: 483
+# Количество доменов: 486
 DOMAIN-SUFFIX,10minutemail.com
 DOMAIN-SUFFIX,1337x.to
 DOMAIN-SUFFIX,4pda.to
+DOMAIN-SUFFIX,64.media.tumblr.com
 DOMAIN-SUFFIX,7tv.app
 DOMAIN-SUFFIX,ab.chatgpt.com
 DOMAIN-SUFFIX,abook-club.ru
@@ -182,6 +183,7 @@ DOMAIN-SUFFIX,happycolorapp.com
 DOMAIN-SUFFIX,hd.zetfix.online
 DOMAIN-SUFFIX,hdkinoteatr.com
 DOMAIN-SUFFIX,hdrezka.fm
+DOMAIN-SUFFIX,helioadditive.com
 DOMAIN-SUFFIX,helm.releases.hashicorp.com
 DOMAIN-SUFFIX,holod.global.ssl.fastly.net
 DOMAIN-SUFFIX,holod.media
@@ -278,6 +280,7 @@ DOMAIN-SUFFIX,omv-extras.org
 DOMAIN-SUFFIX,onlineradiobox.com
 DOMAIN-SUFFIX,onlinesim.ru
 DOMAIN-SUFFIX,open.spotify.com
+DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,openwrt.wk.cz
 DOMAIN-SUFFIX,orbit-games.com
 DOMAIN-SUFFIX,os.mbed.com

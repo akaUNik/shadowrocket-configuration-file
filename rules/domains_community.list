@@ -1,8 +1,8 @@
 # NAME: domains_community.list
 # AUTHOR: misha-tgshv
-# REPO: https://github.com/misha-tgshv/shadowrocket-configuration-file
-# UPDATED: 2026-05-19 02:01:38 MSK
-# SOURCE: https://github.com/misha-tgshv/shadowrocket-configuration-file/blob/main/community.list
+# REPO: https://github.com/akaUNik/shadowrocket-configuration-file
+# UPDATED: 2026-12-23 12:37:51 MSK
+# SOURCE: https://github.com/akaUNik/shadowrocket-configuration-file/blob/main/source/community.list
 # special
 DOMAIN-KEYWORD,4pda
 DOMAIN-KEYWORD,canva
@@ -23,6 +23,7 @@ DOMAIN-KEYWORD,threads
 DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,tronlink
 DOMAIN-KEYWORD,whatsapp
+DOMAIN-KEYWORD,soundcloud
 # youtube
 DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,googleusercontent.com
@@ -67,6 +68,10 @@ DOMAIN-SUFFIX,patreon.com
 DOMAIN-SUFFIX,premierleague.com
 DOMAIN-SUFFIX,spotifycdn.com
 DOMAIN-SUFFIX,scdn.co
+DOMAIN-SUFFIX,sponsor.ajay.app
+DOMAIN-SUFFIX,api.sponsor.ajay.app
+DOMAIN-SUFFIX,jetphotos.com
+DOMAIN-SUFFIX,sndcdn.com
 # tools
 DOMAIN-SUFFIX,aol.com
 DOMAIN-SUFFIX,api2.support-kp.com
@@ -110,7 +115,6 @@ DOMAIN-SUFFIX,game.clashofclans.com
 DOMAIN-SUFFIX,gameloft.com
 # network
 DOMAIN-SUFFIX,browserleaks.com
-DOMAIN-SUFFIX,ifconfig.me
 DOMAIN-SUFFIX,ipinfo.io
 DOMAIN-SUFFIX,maxmind.com
 DOMAIN-SUFFIX,speedtest.net

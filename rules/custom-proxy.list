@@ -1,9 +1,9 @@
 # NAME: custom-proxy.list
 # AUTHOR: misha-tgshv
 # REPO: https://github.com/akaUNik/shadowrocket-configuration-file
-# UPDATED: 2026-12-23 15:34:26 MSK
+# UPDATED: 2026-12-23 15:37:54 MSK
 # SOURCE: manual curated list
-# TOTAL:        5
+# TOTAL: 5
 DOMAIN-SUFFIX,cp-rp16-normal-ycru.tiktokv.com
 DOMAIN-SUFFIX,habr.com
 DOMAIN-SUFFIX,p16-sign-sg.tiktokcdn.com
