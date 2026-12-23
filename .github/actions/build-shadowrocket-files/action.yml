@@ -13,6 +13,8 @@ runs:
 
     - name: Генерируем модули в каталоге modules/
       shell: bash -e {0}
+      env:
+        GH_TOKEN: ${{ github.token }}
       run: ./tools/build-modules.sh
 
     - name: Генерируем конфигурации Shadowrocket в каталоге conf/
