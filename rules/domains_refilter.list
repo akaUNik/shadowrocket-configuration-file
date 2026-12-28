@@ -1,7 +1,7 @@
 # NAME: domains_refilter.list
 # AUTHOR: misha-tgshv
 # REPO: https://github.com/akaUNik/shadowrocket-configuration-file
-# UPDATED: 2026-12-27 07:36:06 MSK
+# UPDATED: 2026-12-28 07:58:50 MSK
 # SOURCE: https://github.com/1andrevich/Re-filter-lists
 # TOTAL: 82166
 DOMAIN-SUFFIX,4pda.ru
