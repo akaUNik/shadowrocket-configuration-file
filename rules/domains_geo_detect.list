@@ -1,7 +1,7 @@
 # NAME: domains_geo_detect.list
 # AUTHOR: misha-tgshv
 # REPO: https://github.com/akaUNik/shadowrocket-configuration-file
-# UPDATED: 2027-01-01 08:37:32 MSK
+# UPDATED: 2027-01-02 08:00:17 MSK
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ip-geo-detect.list
 # Количество доменов: 1665
 DOMAIN-SUFFIX,1ip.fr
